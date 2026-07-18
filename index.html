@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>نسمه | الأمن السيبراني</title>
+
+<link rel="icon" href="favicon.png">
+
+<meta name="description" content="نسمه - Cybersecurity Student | رحلة تعلم الأمن السيبراني واختبار الاختراق وأمن الشبكات">
+
+<meta name="keywords" content="Cybersecurity, Penetration Testing, Network Security, Linux, Ethical Hacking">
+
+<meta name="author" content="نسمه">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,Arial,sans-serif;
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+    background-color:#040d1a;
+    background-image:
+    linear-gradient(#00d9ff11 1px, transparent 1px),
+    linear-gradient(90deg,#00d9ff11 1px, transparent 1px);
+    background-size:40px 40px;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+height:65px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 5%;
+background:#071b33;
+border-bottom:1px solid #00d9ff;
+}
+
+.logo{
+color:#00d9ff;
+font-size:12px;
+font-weight:bold;
+border-left:1px solid #00d9ff55;
+padding-left:25px;
+} 
+
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:12px;
+margin:0 5px;
+transition:.3s;
+}
+
+
+nav a:hover{
+
+color:#00d9ff;
+
+}
+
+/* Hero */
+
+.hero{
+
+padding:70px 10%;
+display:flex;
+justify-content:center;
+text-align:center;
+
+}
+
+
+.profile-img{
+
+width:100px;
+height:100px;
+
+margin:0 auto 20px;
+
+border-radius:50%;
+
+overflow:hidden;
+
+border:2px solid #00d9ff;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+
+}
+
+
+.profile-img img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+} 
+
+.security-info{
+
+margin-top:20px;
+padding:15px;
+background:#061426;
+border:1px solid #00d9ff33;
+border-radius:10px;
+text-align:right;
+
+}
+
+
+.security-info span{
+
+color:#00d9ff;
+
+} 
+
+.hero-box{ 
+background:#071b33;
+border:1px solid #00d9ff55;
+border-radius:15px;
+padding:35px;
+max-width:650px;
+box-shadow:0 0 20px #00d9ff22;
+
+}
+
+
+.hero h1{
+font-size:32px;
+margin-bottom:10px;
+}
+
+
+.hero span{
+color:#00d9ff;
+}
+
+
+.hero h2{
+font-size:18px;
+}
+
+
+.hero p{
+font-size:14px;
+color:#c5d7e5;
+margin:15px 0;
+}
+
+
+.btn{
+
+background:#00d9ff;
+color:#04101d;
+padding:10px 25px;
+border-radius:20px;
+text-decoration:none;
+font-size:13px;
+
+}
+
+
+.btn:hover{
+
+transform:translateY(-3px);
+box-shadow:0 0 15px #00d9ff;
+
+} 
+
+
+.card-btn{
+
+display:inline-block;
+margin-top:15px;
+padding:8px 18px;
+background:#00d9ff;
+color:#04101d;
+border-radius:20px;
+text-decoration:none;
+font-size:12px;
+
+} 
+
+
+.card-btn:hover{
+
+box-shadow:0 0 15px #00d9ff;
+transform:translateY(-3px);
+
+} 
+
+
+
+
+.status{
+
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:25px;
+flex-wrap:wrap;
+
+}
+
+
+.status div{
+
+background:#061426;
+border:1px solid #00d9ff33;
+border-radius:10px;
+padding:12px;
+width:130px;
+font-size:13px;
+
+}
+
+
+.status span{
+
+color:#00d9ff;
+font-size:12px;
+
+} 
+
+
+
+/* Sections */
+
+section{
+
+width:80%;
+margin:35px auto;
+background:#071b33;
+border:1px solid #123654;
+border-radius:15px;
+padding:30px;
+
+}
+
+
+.title{
+
+font-size:22px;
+color:#00d9ff;
+padding-bottom:12px;
+margin-bottom:20px;
+border-bottom:1px solid #00d9ff55;
+
+}
+
+
+.title:hover{
+
+letter-spacing:1px;
+
+} 
+
+section p{
+
+font-size:14px;
+line-height:2;
+color:#d9e8f2;
+
+}
+
+
+
+/* Cards */
+
+.cards{
+
+display:flex;
+gap:15px;
+justify-content:center;
+flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+width:230px;
+background:#061426;
+border:1px solid #00d9ff33;
+border-radius:12px;
+padding:20px;
+transition:.3s;
+cursor:pointer;
+
+}
+
+
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+.card,
+section,
+.hero-box{
+
+animation:fadeUp .8s ease;
+
+}
+
+.card:hover{
+
+border-color:#00d9ff;
+transform:translateY(-5px);
+box-shadow:0 0 15px #00d9ff33;
+
+} 
+
+
+
+.card h3{
+
+color:#00d9ff;
+font-size:16px;
+margin-bottom:15px;
+
+}
+
+
+
+.card p{
+
+font-size:13px;
+
+}
+
+
+
+/* Timeline */
+
+
+.timeline{
+
+border-right:2px solid #00d9ff;
+padding-right:20px;
+
+}
+
+
+.timeline div{
+
+background:#061426;
+border:1px solid #123654;
+border-radius:10px;
+padding:15px;
+margin-bottom:15px;
+
+}
+
+
+.timeline h4{
+
+color:#00d9ff;
+font-size:15px;
+
+}
+
+
+.link-btn{
+
+display:inline-block;
+margin-top:15px;
+
+background:#00d9ff;
+color:#04101d;
+
+padding:8px 18px;
+
+border-radius:20px;
+
+text-decoration:none;
+
+font-size:12px;
+
+} 
+
+
+
+
+.hero > div{
+
+animation:fadeUp 1s ease;
+
+}
+
+
+section{
+
+animation:fadeUp .8s ease;
+
+}
+
+
+
+
+section{
+
+animation:fadeUp .8s ease;
+
+}
+
+
+
+
+.status-text{
+
+display:inline-block;
+margin-top:15px;
+padding:5px 12px;
+border-radius:15px;
+background:#00d9ff22;
+color:#00d9ff;
+font-size:12px;
+
+} 
+
+
+.cv-btn{
+
+display:inline-block;
+margin-bottom:25px;
+
+} 
+
+.footer-btn{
+
+display:inline-block;
+margin-bottom:15px;
+
+background:#00d9ff;
+color:#04101d;
+
+padding:8px 20px;
+
+border-radius:20px;
+
+text-decoration:none;
+
+font-size:13px;
+
+}
+
+
+
+/* Footer */
+
+
+footer{
+
+margin-top:40px;
+padding:20px;
+text-align:center;
+background:#071b33;
+border-top:1px solid #00d9ff;
+font-size:12px;
+
+}
+
+
+@media(max-width:700px){
+
+nav{
+
+padding:0 4%;
+
+}
+
+
+nav a{
+
+font-size:11px;
+margin:0 4px;
+
+}
+
+
+.hero{
+
+padding:50px 5%;
+
+}
+
+
+.hero h1{
+
+font-size:26px;
+
+}
+
+
+section{
+
+width:90%;
+padding:20px;
+
+}
+
+
+.card{
+
+width:100%;
+
+}
+
+
+.title{
+
+font-size:20px;
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<nav>
+
+<div class="logo">
+نسمه | Cybersecurity
+</div>
+
+
+<div>
+
+<a href="#home">الرئيسية</a>
+
+<a href="#about">
+عني
+</a>
+
+<a href="#skills">
+المهارات
+</a>
+
+<a href="#tools">
+الأدوات
+</a>
+
+<a href="#certificates">
+الشهادات
+</a>
+
+<a href="#labs">
+المختبرات
+</a>
+
+<a href="#projects">
+المشاريع
+</a>
+
+<a href="#achievements">
+الإنجازات
+</a>
+
+<a href="#contact">
+التواصل
+</a>
+
+
+</div>
+
+
+</nav>
+
+
+<div class="hero" id="home">
+
+
+<div class="hero-box">
+
+
+<div class="profile-img">
+<img src="profile.jpg">
+</div>
+
+
+<h1>
+مرحبًا، أنا <span>نسمه</span>
+</h1>
+
+
+<h2>
+𓆩𝐌.𝐗.𝐑𓆪
+</h2>
+
+<p>
+    
+Cybersecurity Student
+
+</p>
+
+<a class="btn" href="#journey">
+شاهد رحلتي
+</a>
+
+
+<div class="security-info">
+
+<p>
+<span>المجال:</span>
+الأمن السيبراني
+</p>
+
+<p>
+<span>التركيز:</span>
+اختبار الاختراق وأمن الشبكات
+</p>
+
+<p>
+<span>الهدف:</span>
+بناء خبرة عملية ومشاريع أمنية
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<section id="about">
+
+
+<h2 class="title">
+من أنا؟
+</h2>
+
+<p>
+
+أنا نسمه، مهتمة بمجال الأمن السيبراني واختبار الاختراق وأمن الشبكات.
+أعمل على تطوير معرفتي في الشبكات، لينكس، البرمجة،
+وأدوات تحليل واختبار الأنظمة بطريقة أخلاقية.
+
+</p>
+
+
+
+
+
+</section>
+
+
+<section id="journey">
+
+<h2 class="title">
+رحلتي التعليمية
+</h2>
+
+
+<div class="timeline">
+
+
+<div>
+<h4>البداية</h4>
+<p>
+بدأت بتعلم أساسيات الكمبيوتر والشبكات وفهم طريقة عمل الأنظمة.
+</p>
+</div>
+
+
+<div>
+<h4>مرحلة التطوير</h4>
+<p>
+تعلمت Linux، البرمجة، ومبادئ الأمن السيبراني واختبار الاختراق.
+</p>
+</div>
+
+
+<div>
+<h4>الهدف</h4>
+<p>
+بناء خبرة عملية وإنشاء مشاريع أمنية حقيقية.
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section id="skills">
+
+
+<h2 class="title">
+المهارات
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+الشبكات
+</h3>
+
+<p>
+TCP/IP<br>
+OSI Model<br>
+DNS<br>
+DHCP<br>
+Network Security
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+الأمن السيبراني
+</h3>
+
+<p>
+اختبار الاختراق<br>
+تحليل الثغرات<br>
+أمن الويب<br>
+مفاهيم الحماية
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+الأدوات
+</h3>
+
+<p>
+Kali Linux<br>
+Nmap<br>
+Wireshark<br>
+Burp Suite
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+<section id="tools">
+
+<h2 class="title">
+Toolbox | الأدوات
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+Kali Linux 🐧
+</h3>
+
+<p>
+نظام تشغيل مخصص لاختبار الاختراق والتحليل الأمني، يحتوي على أدوات أمنية متعددة.
+<br><br>
+<b>الاستخدام:</b> Penetration Testing
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Nmap 🔍
+</h3>
+
+<p>
+أداة لفحص الشبكات واكتشاف الأجهزة والخدمات والمنافذ المفتوحة.
+<br><br>
+<b>الاستخدام:</b> Network Scanning
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Wireshark 📡
+</h3>
+
+<p>
+أداة لتحليل حزم الشبكة ومراقبة حركة البيانات وفهم الاتصالات.
+<br><br>
+<b>الاستخدام:</b> Network Analysis
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Burp Suite 🕵️
+</h3>
+
+<p>
+منصة لاختبار أمان تطبيقات الويب وتحليل الطلبات واكتشاف الثغرات.
+<br><br>
+<b>الاستخدام:</b> Web Security
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+<section id="certificates">
+
+<h2 class="title">
+الشهادات والدورات
+</h2>
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+Network+
+</h3>
+
+<p>
+أساس قوي في الشبكات، البروتوكولات، وطريقة عمل البنية التحتية.
+</p>
+
+
+<span class="status-text">
+قيد الدراسة
+</span>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Security+
+</h3>
+
+<p>
+مفاهيم الأمن السيبراني، إدارة المخاطر، وطرق الحماية.
+</p>
+
+
+<span class="status-text">
+قيد الدراسة
+</span>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+CCNA
+</h3>
+
+<p>
+Routing, Switching وإدارة الشبكات.
+</p>
+
+<span class="status-text">
+قيد الدراسة
+</span>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Linux
+</h3>
+
+<p>
+إدارة الأنظمة، الأوامر، والصلاحيات في بيئة لينكس.
+</p>
+
+<span class="status-text">
+قيد الدراسة
+</span>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<section id="labs">
+
+<h2 class="title">
+التدريب والمختبرات الأمنية
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+TryHackMe
+</h3>
+
+<p>
+تطبيق عملي على الأمن السيبراني، حل المختبرات وفهم الهجمات وطرق الحماية.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Hack The Box
+</h3>
+
+<p>
+تطوير مهارات اختبار الاختراق وتحليل الأنظمة بشكل عملي.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+CTF Challenges
+</h3>
+
+<p>
+تحديات أمنية لتطوير مهارات البحث والتحليل واكتشاف الثغرات.
+</p>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2 class="title">
+المشاريع
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+Network Scanner
+</h3>
+
+<p>
+أداة مبنية باستخدام Python لفحص الشبكات واكتشاف الأجهزة والخدمات المتاحة.
+<br><br>
+
+<b>التقنيات:</b> Python - Networking
+<br>
+
+<b>الحالة:</b> قيد التطوير
+</p>
+
+<a href="network-scanner.html" class="card-btn">
+عرض المشروع
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+Security Toolkit
+</h3>
+
+<p>
+مجموعة أدوات أمنية بسيطة تساعد في تنفيذ مهام التحليل والفحص الأمني.
+<br><br>
+
+<b>التقنيات:</b> Python - Linux
+<br>
+
+<b>الحالة:</b> قيد التطوير
+
+</p>
+
+<a href="security-toolkit.html" class="card-btn">
+عرض المشروع
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>
+Web Security Lab
+</h3>
+
+<p>
+بيئة تدريبية لفهم ثغرات تطبيقات الويب وتجربة طرق الحماية منها.
+<br><br>
+
+<b>التقنيات:</b> Web Security - Burp Suite
+<br>
+
+<b>الحالة:</b> قيد التطوير
+
+</p>
+
+<a href="web-security-lab.html" class="card-btn">
+عرض المشروع
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="achievements">
+
+<h2 class="title">
+Achievements | الإنجازات
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+Cybersecurity Journey
+</h3>
+
+<p>
+بناء رحلة تعلم مستمرة في الأمن السيبراني، الشبكات، لينكس والبرمجة.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Security Projects
+</h3>
+
+<p>
+تطوير مشاريع أمنية عملية مثل أدوات الفحص والتحليل الأمني.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+CTF & Labs
+</h3>
+
+<p>
+التدرب على المختبرات الأمنية والتحديات لتطوير مهارات اكتشاف الثغرات.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Programming Skills
+</h3>
+
+<p>
+تطوير مهارات البرمجة واستخدام Python لبناء أدوات ومشاريع تقنية.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+<section id="contact">
+
+<h2 class="title">
+تواصل معي
+</h2>
+
+<a class="btn cv-btn" href="CV.pdf" download>
+تحميل السيرة الذاتية
+</a>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+
+<h3>
+GitHub
+</h3>
+
+<p>
+عرض المشاريع البرمجية والأدوات الأمنية.
+</p>
+
+<span class="card-btn">
+زيارة الحساب
+</span>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+LinkedIn
+</h3>
+
+<p>
+التواصل المهني وبناء العلاقات في مجال الأمن السيبراني.
+</p>
+
+<span class="card-btn">
+زيارة الحساب
+</span>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Email
+</h3>
+
+<p>
+nsmh1325@gmail.com
+</p>
+
+<a class="link-btn" href="mailto:nsmh1325@gmail.com">
+إرسال بريد
+</a>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<footer>
+
+<a href="#home" class="footer-btn">
+العودة للأعلى ↑
+</a>
+
+<br><br>
+
+© 2026 نسمه - رحلة في الأمن السيبراني
+
+</footer>
+
+
+</body>
+
+</html>
